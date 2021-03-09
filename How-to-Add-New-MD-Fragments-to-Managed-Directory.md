@@ -1,0 +1,1 @@
+Instructions for adding the ability of managed directory tool to hold subtemplates for currently nonsupported section of metadata
